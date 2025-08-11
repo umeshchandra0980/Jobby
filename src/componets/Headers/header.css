@@ -1,0 +1,28 @@
+.main{
+    display: flex;
+    justify-content: space-between;
+    background-color:white;
+    color: white;
+    height: 60px;
+    align-items: center;
+    
+}
+.small-con{
+    display: flex;
+
+    color: white;
+
+
+}
+img{
+    height: 40px;
+}
+.p{
+color: white;
+gap: 10;
+margin: 6px;
+}
+button{
+    background-color: blue;
+    padding: 10px;
+}
